@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Course Registration Form</title>
+
+<style>
+    body{
+        font-family: Arial, sans-serif;
+        margin: 20px;
+    }
+    h1, h3{
+        text-align: center;
+        margin: 5px;
+    }
+    table{
+        width: 100%;
+        border-collapse: collapse;
+    }
+    td, th{
+        border: 1px solid black;
+        padding: 6px;
+        font-size: 14px;
+    }
+    .section{
+        background:blue;
+        color: white;
+        font-weight: bold;
+    }
+    input, select{
+        width: 95%;
+        padding: 4px;
+    }
+    .radio-group input{
+        width: auto;
+    }
+    .center{
+        text-align: center;
+    }
+</style>
+
+</head>
+
+<body>
+
+<h1><u>COURSE REGISTRATION FORM</u></h1>
+
+<form>
+
+<table>
+
+<tr class="section"><td colspan="2">1. Registration Form</td></tr>
+
+<tr>
+<td>1.0 Have you got online reference number for enrolment with NIELIT Accreditation Extension Center</td>
+<td class="radio-group">
+ No<input type="radio" name="ref">
+Yes<input type="radio" name="ref"> 
+</td>
+</tr>
+
+<tr>
+<td>1.1 Registration sought for</td>
+<td>
+<select>
+<option>O LEVEL</option>
+</select>
+</td>
+</tr>
+
+<tr>
+<td>1.2 Applied As</td>
+<td class="radio-group">
+Direct Candidate<input type="radio" name="apply" checked> 
+ Through Institute<input type="radio" name="apply">
+</tr>
+
+<tr>
+<td>1.3 Exam Cycle</td>
+<td><input type="text" value="July, 2022"></td>
+</tr>
+
+<tr>
+<td>1.4 Registration Fee Will Be Paid By?</td>
+<td>Candidate Direct to NIELIT</td>
+</tr>
+
+<tr class="section"><td colspan="2">2. Applicant's Personal Details</td></tr>
+
+<tr>
+<td>2.1 Applicant's full name</td>
+<td>
+<select>
+<option style="width:10%;">-Select-</option>
+<input type="text">
+</select>
+</td>
+</tr>
+
+<tr>
+<td>2.2 Care Of</td>
+<td class="radio-group">
+ Parents<input type="radio" name="care" checked>
+ Guardian<input type="radio" name="care">
+</td>
+</tr>
+<tr>
+<td>2.2.1 Father's Name</td>
+<td>
+<select style="width:30%;">
+<option value="Mr.">Mr.</option>
+</select>
+<input type="text" style="width:50%;">
+</td>
+</tr>
+
+<tr>
+<td>2.2.2 Mother's Name</td>
+<td>
+<select style="width:30%;">
+<option>Mrs.</option>
+</select>
+<input type="text" style="width:50%;">
+</td>
+</tr>
+
+<tr>
+<td>2.3 Gender</td>
+<td class="radio-group">
+<input type="radio" name="gender"> Male
+<input type="radio" name="gender"> Female
+<input type="radio" name="gender"> Others
+</td>
+</tr>
+
+<tr>
+<td>2.4 Date of Birth</td>
+<td><input type="date"></td>
+</tr>
+
+<tr>
+<td>2.5 Marital Status</td>
+<td>
+<select>
+<option>-Select-</option>
+</select>
+</td>
+</tr>
+
+<tr>
+<td>2.6 Category</td>
+<td>
+<select>
+<option>-Select-</option>
+</select>
+</td>
+</tr>
+
+<tr class="section"><td colspan="2">3. Contact Details</td></tr>
+
+<tr>
+<td>3.1 Mobile Number</td>
+<td><input type="text"></td>
+</tr>
+
+<tr>
+<td>3.2 Email ID</td>
+<td><input type="email"></td>
+</tr>
+
+<tr>
+<td>3.3 Address Line 1</td>
+<td><input type="text"></td>
+</tr>
+
+<tr>
+<td>3.4 Address Line 2</td>
+<td><input type="text"></td>
+</tr>
+
+<tr>
+<td>3.5 City</td>
+<td><input type="text"></td>
+</tr>
+
+<tr>
+<td>3.6 State</td>
+<td>
+<select>
+<option>-Select-</option>
+</select>
+</td>
+</tr>
+
+<tr>
+<td>3.7 Pin Code</td>
+<td><input type="text"></td>
+</tr>
+
+<tr class="section"><td colspan="2">4. Educational / Qualification Details</td></tr>
+
+<tr>
+<td>4.1 Highest Educational Qualification</td>
+<td>
+<select>
+<option>-Select-</option>
+</select>
+</td>
+</tr>
+
+<tr>
+<td>4.2 Year of Passing</td>
+<td><input type="text"></td>
+</tr>
+
+<tr class="section"><td colspan="2">5. Identification Details</td></tr>
+
+<tr>
+<td>5.1 Aadhar Card Number</td>
+<td><input type="text"></td>
+</tr>
+
+<tr>
+<td>5.2 Upload Photo</td>
+<td><input type="file"></td>
+</tr>
+
+<tr>
+<td colspan="2" class="center">
+<button type="submit">Submit</button>
+<button type="button">Back</button>
+</td>
+</tr>
+
+</table>
+
+</form>
+
+</body>
+</html>

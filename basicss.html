@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Practice Notes</title>
+</head>
+
+<body>
+
+    <!-- Headings & Paragraph -->
+    <h1>My First Paragraph</h1>
+    <p style="color: aqua;">My first paragraph</p>
+
+    <h2>This is a second heading</h2>
+    <p title='jhon"sa" j'></p>
+    d
+
+    <!-- Quotes inside title attribute -->
+    <p title='John "ShotGun" Nelson'>John with double quotes</p>
+    <p title="John 'ShotGun' Nelson">John with single quotes</p>
+
+    <h1>This is heading 1</h1>
+    <p>This is some text.</p>
+    <hr>
+
+    <h2>This is heading 2</h2>
+    <p>This is some other text.</p>
+    <hr>
+
+    <h3>This is a third heading</h3>
+    <hr>
+
+    <!-- Text Formatting -->
+    <b>Bold text</b><br>
+    <strong>Important text</strong><br>
+    <i>Italic text</i><br>
+    <em>Emphasized text</em><br>
+    <mark>Highlighted text</mark><br>
+    <small>Smaller text</small><br>
+    <del>Deleted text</del><br>
+    <ins>Inserted text</ins><br>
+    <sub>Subscript text</sub><br>
+    <sup>Superscript text</sup><br>
+
+    <p>H<sub>2</sub>O</p>
+
+    <h1>A Short Poem</h1>
+    <p>My favorite color is <del>blue</del> <ins>red</ins>.</p>
+
+    Twinkle twinkle little star,<br>
+    How I wonder what you are.<br><br>
+
+    Up above the world so high,<br>
+    Like a diamond in the sky.<br>
+
+    <!-- Links -->
+    <br>
+    <a href="https://chatgpt.com/">Visit ChatGPT</a><br><br>
+
+    <!-- Image -->
+    <img src="w3school.jpg" alt="W3Schools.com" width="104" height="142">
+
+    <!-- Blockquote -->
+    <blockquote cite="http://www.worldwildlife.org/who/index.html">
+        for 60
+    </blockquote>
+
+    <!-- Abbreviation -->
+    <p>The <abbr title="World Health Organization">WHO</abbr> was founded in 1948.</p>
+
+    <!-- Address -->
+    <address>
+        Written by John Doe.<br>
+        Visit us at:<br>
+        Example.com<br>
+        Box 564, Disneyland<br>
+        USA
+    </address>
+
+    <br>
+
+    <!-- Bookmark -->
+    <h2>Absolute URLs</h2>
+    <h2 id="C4">Chapter 4</h2>
+    <a href="#C4">Jump to Chapter 4</a>
+
+    <p><a href="https://www.w3.org/">W3C</a></p>
+    <p><a href="https://www.google.com/">Google</a></p>
+
+    <!-- Relative URLs -->
+    <h2>Relative URLs</h2>
+    <p><a href="html_images.asp">HTML Images</a></p>
+    <p><a href="/css/default.asp">CSS Tutorial</a></p>
+
+    <!-- Cite & Direction -->
+    <p><cite>The Scream</cite> by Edvard Munch</p>
+    <bdo dir="rtl">right to left text</bdo>
+
+    <p>www <q>ok?</q></p>
+
+    <!-- Colors -->
+    <h1 style="color:Tomato;">Hello World</h1>
+    <p style="color:DodgerBlue;">Lorem ipsum...</p>
+    <p style="color:MediumSeaGreen;">Ut wisi enim...</p>
+
+    <h1 style="border:2px solid Tomato;">Hello World</h1>
+    <h1 style="border:2px solid DodgerBlue;">Hello World</h1>
+    <h1 style="border:2px solid Violet;">Hello World</h1>
+
+    <h1 style="background-color:rgb(255, 99, 71);">RGB Color</h1>
+    <h1 style="background-color:#ff6347;">HEX Color</h1>
+    <h1 style="background-color:hsl(9, 100%, 64%);">HSL Color</h1>
+
+    <!-- Picture Element -->
+    <picture>
+        <source srcset="img_avatar.png">
+        <source srcset="img_girl.jpg">
+        <img src="img_beatles.gif" alt="Beatles" style="width:auto;">
+    </picture>
+
+    <!-- Notes:
+        <img> Defines an image
+        <map> Defines an image map
+        <area> Defines a clickable area
+        <picture> Defines multiple image resources
+
+        Inline CSS → style=""
+        Internal CSS → <style> in head
+        External CSS → <link> to external file
+    -->
+
+
+    <!-- ================= HTML Structure Explanation ================= -->
+
+<h2>HTML Document Structure</h2>
+<p>
+Every HTML document starts with <strong>&lt;!DOCTYPE html&gt;</strong> which tells the browser that this is an HTML5 document.
+The <strong>&lt;html&gt;</strong> element is the root element of the page.
+Inside it, the <strong>&lt;head&gt;</strong> section contains meta information like title, character encoding and CSS links.
+The <strong>&lt;body&gt;</strong> section contains everything visible on the webpage.
+</p>
+
+<h2>Meta Tags</h2>
+<p>
+Meta tags provide information about the webpage to browsers and search engines.
+The charset meta tag defines character encoding.
+The viewport meta tag controls layout on mobile devices.
+Meta description helps search engines understand the page content.
+</p>
+
+<h2>HTML Forms</h2>
+<p>
+Forms are used to collect user input.
+The <strong>&lt;form&gt;</strong> element contains input elements like text fields, radio buttons, checkboxes and submit buttons.
+The action attribute defines where the form data is sent.
+The method attribute defines how data is sent such as GET or POST.
+</p>
+
+<h2>Input Types</h2>
+<p>
+HTML provides different input types such as text, password, email, number, date and file.
+Each input type helps validate user input automatically in modern browsers.
+For example, email type checks proper email format and number type restricts non-numeric values.
+</p>
+
+<h2>Semantic HTML</h2>
+<p>
+Semantic elements clearly describe their meaning to both browser and developer.
+Examples include <strong>&lt;header&gt;</strong>, <strong>&lt;nav&gt;</strong>, <strong>&lt;section&gt;</strong>, <strong>&lt;article&gt;</strong>, <strong>&lt;footer&gt;</strong>.
+Using semantic HTML improves SEO and accessibility.
+</p>
+
+<h2>HTML Entities</h2>
+<p>
+Entities are used to display reserved characters.
+For example, &amp;lt; displays less than symbol and &amp;amp; displays ampersand.
+They are useful when you want to show HTML code on a webpage.
+</p>
+
+<h2>Audio and Video</h2>
+<p>
+HTML5 supports multimedia using <strong>&lt;audio&gt;</strong> and <strong>&lt;video&gt;</strong> elements.
+The controls attribute adds play and pause buttons.
+The source element is used to define multiple media formats.
+</p>
+
+<h2>Iframe</h2>
+<p>
+The <strong>&lt;iframe&gt;</strong> element is used to embed another webpage inside your webpage.
+It is commonly used to embed YouTube videos, maps or external content.
+</p>
+
+<h2>HTML Comments</h2>
+<p>
+Comments are written using &lt;!-- comment --&gt;.
+Comments are not displayed in the browser.
+They are useful for explaining code and temporarily disabling parts of HTML.
+</p>
+
+<h2>HTML Accessibility</h2>
+<p>
+Accessibility ensures websites can be used by everyone including people with disabilities.
+Using proper alt attributes for images and semantic elements improves accessibility.
+Screen readers rely on structured HTML to describe content properly.
+</p>
+
+<h2>Difference Between Block and Inline Elements</h2>
+<p>
+Block elements take full width and start on a new line such as div, p and h1.
+Inline elements do not start on a new line and only take necessary width such as span, a and strong.
+Understanding this helps control layout properly.
+</p>
+</body>
+</html>

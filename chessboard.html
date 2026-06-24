@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ChessBoard</title>
+
+<style>
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Board */
+.chessboard {
+    width: 400px;
+    height: 400px;
+    display: flex;
+    flex-wrap: wrap;
+    border: 2px solid black;
+}
+
+/* Each square */
+.chessboard div {
+    width: calc(100% / 8);
+    height: calc(100% / 8);
+    font-size: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Colors */
+.white {
+    background-color: white;
+}
+
+.black {
+    background-color: black;
+    color: white;
+}
+</style>
+</head>
+
+<body>
+
+<div class="chessboard">
+
+<!-- Row 1 -->
+<div class="white">&#9820;</div>
+<div class="black">&#9822;</div>
+<div class="white">&#9821;</div>
+<div class="black">&#9818;</div>
+<div class="white">&#9819;</div>
+<div class="black">&#9821;</div>
+<div class="white">&#9822;</div>
+<div class="black">&#9820;</div>
+
+<!-- Row 2 -->
+<div class="black">&#9823;</div>
+<div class="white">&#9823;</div>
+<div class="black">&#9823;</div>
+<div class="white">&#9823;</div>
+<div class="black">&#9823;</div>
+<div class="white">&#9823;</div>
+<div class="black">&#9823;</div>
+<div class="white">&#9823;</div>
+
+<!-- Repeat pattern -->
+<!-- Row 3 -->
+<div class="white"></div><div class="black"></div><div class="white"></div><div class="black"></div><div class="white"></div><div class="black"></div><div class="white"></div><div class="black"></div>
+
+<!-- Row 4 -->
+<div class="black"></div><div class="white"></div><div class="black"></div><div class="white"></div><div class="black"></div><div class="white"></div><div class="black"></div><div class="white"></div>
+
+<!-- Row 5 -->
+<div class="white"></div><div class="black"></div><div class="white"></div><div class="black"></div><div class="white"></div><div class="black"></div><div class="white"></div><div class="black"></div>
+
+<!-- Row 6 -->
+<div class="black"></div><div class="white"></div><div class="black"></div><div class="white"></div><div class="black"></div><div class="white"></div><div class="black"></div><div class="white"></div>
+
+<!-- Row 7 -->
+<div class="white"></div><div class="black"></div><div class="white"></div><div class="black"></div><div class="white"></div><div class="black"></div><div class="white"></div><div class="black"></div>
+
+<!-- Row 8 -->
+<div class="black"></div><div class="white"></div><div class="black"></div><div class="white"></div><div class="black"></div><div class="white"></div><div class="black"></div><div class="white"></div>
+
+</div>
+
+</body>
+</html>

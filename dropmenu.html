@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            margin: 0;
+            padding: 0;
+        }
+        ul{
+            list-style-type: none;
+           background-color: black;
+           color:white
+        }
+        ul li{
+            display: inline-block;
+            padding: 20px;
+        }
+        ul li:hover{
+            background-color: rgb(3, 71, 12);
+            color:white;
+        }
+        .dropdown{
+            display: none;
+        }
+     ul li:hover   .dropdown{
+            display: block;
+            position: absolute;
+            background-color: black;
+            color:white;
+            margin-left: -0.3cm;
+            margin-top:0.27cm ;
+        }
+
+        .dropdown ul{
+            margin: 0;
+            padding: 0;
+        }
+        .dropdown ul li{
+            display: block;
+            
+        }
+        .dropdown ul li:hover .dropdown2{
+            position: absolute;
+            display: block;
+            margin-left: 4.1cm;
+                margin-top: -0.75cm;
+        }
+        .dropdown2{
+            display: none;
+        }
+
+    </style>
+</head>
+<body>
+    <ul>
+        <li>Home</li>
+        <li>About</li>
+        <li>Courses
+            <div class="dropdown">
+                <ul>
+                    <li>Web Development</li>
+                    <li>Mobile Development</li>
+                    <li>Computer Software
+                        <div class="dropdown2">
+                            <ul>
+                            <li>C++</li>
+                            <li>Programming</li>
+                            <li>Operating System</li>
+                            <li>Compiler</li>
+                            <li>Database Management System</li>
+                        </ul>
+                        </div>
+                    </li>
+                    <li>Data Science</li>
+                    <li>Artificial Intelligence</li>
+                </ul>
+            </div>
+        </li>
+        <li>Contact</li>
+    </ul>
+    
+</body>
+</html>

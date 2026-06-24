@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <label for="cars">Choose a car: </label><br />
+    <select name="cars" id="cars" size="3" multiple>
+      <option value="volvo">volvo</option>
+      <option value="lvo">lvo</option>
+      <option value="sab">sab</option>
+      <option value="audi">audi</option></select
+    ><br />
+    <textarea name="message" id="s" rows="10" cols="10">
+        the cat 
+    </textarea>
+    <button type="button" onclick="alert('hello')">click</button>
+    <br />
+    <fieldset>
+      <legend>personalia:</legend>
+      <label for="fname">First name: </label><br />
+      <input type="text" id="fname" name="fname" value="John" /><br />
+      <label for="lname">Last name:</label><br />
+      <input type="text" id="lname" name="lname" value="Doe" /><br /><br />
+      <input type="submit" value="Submit" />
+    </fieldset>
+    <br />
+    <form action="/action_page.php">
+      <input list="browsers" />
+      <datalist id="browsers">
+        <option value="Edge"></option>
+        <option value="Firefox"></option>
+        <option value="Chrome"></option>
+        <option value="Opera"></option>
+        <option value="Safari"></option>
+      </datalist>
+    </form>
+  </body>
+</html>
